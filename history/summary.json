@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 844,
-    "timeDay": 1348,
-    "timeWeek": 1092,
-    "timeMonth": 895,
-    "timeYear": 844,
+    "time": 850,
+    "timeDay": 1390,
+    "timeWeek": 1130,
+    "timeMonth": 906,
+    "timeYear": 850,
     "dailyMinutesDown": {}
   },
   {
@@ -29,9 +29,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 574,
-    "timeDay": 663,
-    "timeWeek": 549,
-    "timeMonth": 576,
+    "timeDay": 646,
+    "timeWeek": 561,
+    "timeMonth": 580,
     "timeYear": 574,
     "dailyMinutesDown": {}
   },
@@ -41,19 +41,21 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "bopp-odoo",
     "status": "down",
-    "uptime": "99.80%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.80%",
-    "time": 2630,
-    "timeDay": 1671,
-    "timeWeek": 2211,
-    "timeMonth": 2295,
-    "timeYear": 2630,
+    "uptime": "99.30%",
+    "uptimeDay": "59.90%",
+    "uptimeWeek": "94.27%",
+    "uptimeMonth": "98.68%",
+    "uptimeYear": "99.30%",
+    "time": 2604,
+    "timeDay": 509,
+    "timeWeek": 1991,
+    "timeMonth": 2253,
+    "timeYear": 2604,
     "dailyMinutesDown": {
       "2026-10-29": 42,
-      "2026-10-28": 185
+      "2026-10-28": 185,
+      "2026-12-21": 275,
+      "2026-12-20": 303
     }
   }
 ]
